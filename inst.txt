@@ -1,0 +1,20 @@
+- go mod init example/serverX
+
+- add your main.go file
+
+- go get github.com/gin-gonic/gin
+
+- go build 
+
+- go run .
+
+#To Dynamically Refresh server, install air
+
+- go install github.com/air-verse/air@latest
+
+- ls $(go env GOPATH)/bin #Make Sure it is installed 
+
+- echo 'export PATH="$PATH:$(go env GOPATH)/bin"' >> ~/.bashrc 
+source ~/.bashrc #Update your Path
+
+- air
